@@ -1,0 +1,8 @@
+[vars]
+SUPABASE_JWT_SECRET = "SobTkp7nftWjh65S8DAsUphsqjcDMKIOIwywGrSOW0k66+i7rR3wl1eSJ5v315XE8bO7PKbK6azkJnJTJcD+tg=="
+
+name = "aegis-worker"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+
